@@ -1,0 +1,292 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{anyt/global//global/global}
+    \entry{BBG23}{article}{}
+      \name{author}{3}{}{%
+        {{hash=821356961fed76bf134c57063ec4e6d4}{%
+           family={Branchereau},
+           familyi={B\bibinitperiod},
+           given={Romain},
+           giveni={R\bibinitperiod}}}%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=160ac1ce0a39ebe36aec92361f7e5781}{%
+           family={Gauvan},
+           familyi={G\bibinitperiod},
+           given={Anthony},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \strng{fullhash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \strng{bibnamehash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \strng{authorbibnamehash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \strng{authornamehash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \strng{authorfullhash}{a98dd50cd68bbb31e82091e2d9d20072}
+      \field{labelalpha}{BBG23}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Collectanea Mathematica}
+      \field{title}{Maximal operators on hyperbolic triangles}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 13}
+      \range{pages}{13}
+    \endentry
+    \entry{BD25}{misc}{}
+      \name{author}{2}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e362c56dc7130d4cc46b674448df8795}{%
+           family={Davalo},
+           familyi={D\bibinitperiod},
+           given={Colin},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \strng{fullhash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \strng{bibnamehash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \strng{authorbibnamehash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \strng{authornamehash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \strng{authorfullhash}{ab728a5fdf91f6cd38d5f57e5cc0fd92}
+      \field{labelalpha}{BD25}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Preprint, {arXiv}:2502.09107 [math.{GT}] (2025)}
+      \field{title}{Anosov deformations of {Barbot} representations}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2502.09107
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2502.09107
+      \endverb
+      \keyw{20H10,53A10}
+    \endentry
+    \entry{BM25}{misc}{}
+      \name{author}{2}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=46be8016a427664a0db2721fca19fe83}{%
+           family={Maret},
+           familyi={M\bibinitperiod},
+           given={Arnaud},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{5846ecd0787c4d90b302ab081bb1847a}
+      \strng{fullhash}{5846ecd0787c4d90b302ab081bb1847a}
+      \strng{bibnamehash}{5846ecd0787c4d90b302ab081bb1847a}
+      \strng{authorbibnamehash}{5846ecd0787c4d90b302ab081bb1847a}
+      \strng{authornamehash}{5846ecd0787c4d90b302ab081bb1847a}
+      \strng{authorfullhash}{5846ecd0787c4d90b302ab081bb1847a}
+      \field{labelalpha}{BM25}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{math.DS}
+      \field{eprinttype}{arXiv}
+      \field{title}{Tykhyy's Conjecture on finite mapping class group orbits}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2409.04379
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2409.04379
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2409.04379
+      \endverb
+    \endentry
+    \entry{Bro23H4}{article}{}
+      \name{author}{1}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{fullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{bibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorbibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authornamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorfullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \field{extraname}{1}
+      \field{labelalpha}{Bro23}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extraalpha}{1}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{accepted for publication in: Analysis and PDE}
+      \field{title}{Almost-fuchsian structures on disk bundles over a surface}
+      \field{year}{2023}
+    \endentry
+    \entry{Bro23Hadamard}{article}{}
+      \name{author}{1}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{fullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{bibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorbibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authornamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorfullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \field{extraname}{2}
+      \field{labelalpha}{Bro23}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extraalpha}{2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{accepted for publication in: Annales de l'Institut Fourier}
+      \field{title}{On {A}lmost-{F}uchsian submanifolds of {H}adamard spaces and the asymptotic {P}lateau problem}
+      \field{year}{2023}
+    \endentry
+    \entry{BroHolo}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{fullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{bibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorbibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authornamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorfullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \field{extraname}{3}
+      \field{labelalpha}{Bro24}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{preprint}
+      \field{title}{Almost-Fuchsian representations in {PU}(2,1)}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2411.16261
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2411.16261
+      \endverb
+      \keyw{53C43,53C42,58J60,53C07}
+    \endentry
+    \entry{BroDom}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{fullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{bibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorbibnamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authornamehash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \strng{authorfullhash}{420dfc4e059d94dbbbd6aba2b3130f5f}
+      \field{extraname}{4}
+      \field{labelalpha}{Bro25}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{math.DG}
+      \field{eprinttype}{arXiv}
+      \field{title}{Dominating manifolds by radial spaces}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2506.15621
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2506.15621
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2506.15621
+      \endverb
+    \endentry
+    \entry{BS24}{article}{}
+      \name{author}{2}{}{%
+        {{hash=420dfc4e059d94dbbbd6aba2b3130f5f}{%
+           family={Bronstein},
+           familyi={B\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3bff2bfed01f30790807354d8ea304ff}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Graham\bibnamedelima Andrew},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {English}%
+      }
+      \strng{namehash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \strng{fullhash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \strng{bibnamehash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \strng{authorbibnamehash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \strng{authornamehash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \strng{authorfullhash}{a2d61cac8e74ec092ddc213c9c6293b1}
+      \field{labelalpha}{BS24}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0046-5755}
+      \field{journaltitle}{Geom. Dedicata}
+      \field{note}{Id/No 19}
+      \field{number}{1}
+      \field{title}{On a convexity property of the space of almost {Fuchsian} immersions}
+      \field{volume}{218}
+      \field{year}{2024}
+      \field{pages}{14}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/s10711-023-00865-0
+      \endverb
+      \keyw{57K20,35J15,53A05,53C42,58J05}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

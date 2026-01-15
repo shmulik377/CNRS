@@ -1,0 +1,109 @@
+\documentclass[12pt]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{esint}%for fint
+
+\usepackage[pdftitle={ResumeTravaux},
+  pdfauthor={Samuel Bronstein},
+  pdffitwindow=true,
+  breaklinks=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=red,
+  citecolor=red,
+  anchorcolor=red]{hyperref}
+\usepackage{titleps}
+\usepackage{xcolor}
+\definecolor{links}{RGB}{70,0,255}
+\hypersetup{citecolor=blue,linkcolor=links}
+
+\usepackage{subfiles}
+
+\usepackage[backend=biber,style=alphabetic]{biblatex}
+\addbibresource{references.bib}
+
+\numberwithin{equation}{section}
+\numberwithin{table}{section}
+\numberwithin{figure}{section}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\R}{\mathbb R}
+\renewcommand{\H}{\mathbb H}
+\renewcommand{\S}{\mathbb S}
+\newcommand{\Hom}{\text{Hom}}
+\newcommand{\Tr}{\text{Tr}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\calA}{\mathcal A}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\calV}{\mathcal V}
+\newcommand{\T}{\mathbb T}
+\newcommand{\calZ}{\mathcal Z}
+\newcommand{\dbar}{\overline{\partial}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Vol}{\text{Vol}}
+\newcommand{\avg}[1]{\overline{#1}}
+\newcommand{\II}{\text{I\!I}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Isom}{\mathrm{Isom}}
+\newcommand{\Teich}{\mathfrak{T}}
+\newcommand{\Map}{\mathrm{Map}}
+\newcommand{\mycomment}[1]{\textcolor{blue}{#1}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+%\newtheorem*{theorem*}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+%\newtheorem{proposition}[theorem]{Proposition}
+%\newtheorem{propdef}[theorem]{Propriété-Définition}
+%\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+%\newtheorem{algorithm}[theorem]{Algorithm}
+%\newtheorem{criterion}[theorem]{Criterion}
+
+\theoremstyle{definition}
+%\newtheorem{definition}[theorem]{Definition}
+%\newtheorem{assumption}[theorem]{Assumption}
+%\newtheorem{convention}[theorem]{Convention}
+%\newtheorem{example}[theorem]{Example}
+%\newtheorem{notation}[theorem]{Notation}
+%\newtheorem{condition}[theorem]{Condition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{objectif}[theorem]{Objectif}
+%\newtheorem{problem}[definition]{Problem}
+
+%\theoremstyle{remark}
+%\newtheorem{remark}{Remark}[section]
+
+\title{Liste de productions scientifiques}
+\author{Samuel Bronstein}
+\date{2025}
+
+\begin{document}
+\maketitle
+\underline{Liste de sept productions scientifiques en appui de ma candidature}
+\begin{enumerate}
+	\item
+	\fullcite{BS24}
+	\item
+	\fullcite{Bro23Hadamard}
+	\item
+	\fullcite{Bro23H4}
+	\item
+	\fullcite{BroHolo}
+	\item
+	\fullcite{BroDom}
+	\item
+	\fullcite{BD25}
+	\item
+	\fullcite{BM25}
+\end{enumerate}
+\end{document}

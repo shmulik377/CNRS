@@ -1,0 +1,15 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'ResumeTravaux.blg'
+[42] biber:340> INFO - === jeu. janv.  8, 2026, 13:49:18
+[50] Biber.pm:419> INFO - Reading 'ResumeTravaux.bcf'
+[84] Biber.pm:979> INFO - Found 8 citekeys in bib section 0
+[91] Biber.pm:4419> INFO - Processing section 0
+[97] Biber.pm:4610> INFO - Looking for bibtex file 'references.bib' for section 0
+[102] bibtex.pm:1713> INFO - LaTeX decoding ...
+[265] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[314] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[314] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[314] Biber.pm:4239> INFO - Sorting list 'anyt/global//global/global' of type 'entry' with template 'anyt' and locale 'en-US'
+[314] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[321] bbl.pm:660> INFO - Writing 'ResumeTravaux.bbl' with encoding 'UTF-8'
+[322] bbl.pm:763> INFO - Output to ResumeTravaux.bbl

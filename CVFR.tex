@@ -1,0 +1,242 @@
+\documentclass[paper=a4,fontsize=11pt]{scrartcl} % KOMA-article class
+							
+%\usepackage[french]{babel}
+\usepackage[utf8x]{inputenc}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{amsmath,amsfonts,amsthm}   % Math packages
+\usepackage{graphicx}          % Enable pdflatex
+\usepackage[svgnames]{xcolor}      % Colors by their 'svgnames'
+\usepackage{geometry}
+	\textheight=700px          % Saving trees ;-)
+\usepackage{url}
+
+
+\frenchspacing       % Better looking spacings after periods
+\pagestyle{empty}
+
+%%% Custom sectioning (sectsty package)
+%%% ------------------------------------------------------------
+\usepackage{sectsty}
+
+\sectionfont{%			      % Change font of \section command
+	\usefont{OT1}{phv}{b}{n}%		% bch-b-n : CharterBT-Bold font
+	\sectionrule{0pt}{0pt}{-5pt}{3pt}}
+
+%%% Macros
+%%% ------------------------------------------------------------
+\newlength{\spacebox}
+\settowidth{\spacebox}{8888888888}			% Box to align text
+\newcommand{\sepspace}{\vspace*{1em}}		% Vertical space macro
+
+\newcommand{\MyName}[1]{ % Name
+		\Huge \usefont{OT1}{phv}{b}{n} \hfill #1
+		\par \normalsize \normalfont}
+		
+\newcommand{\MySlogan}[1]{ % Slogan (optional)
+		\large \usefont{OT1}{phv}{m}{n}\hfill \textit{#1}
+		\par \normalsize \normalfont}
+
+\newcommand{\NewPart}[1]{\section*{\uppercase{#1}}}
+
+\newcommand{\PersonalEntry}[2]{
+		\noindent\hangindent=2em\hangafter=0 % Indentation
+		\parbox{\spacebox}{    % Box to align text
+		\textit{#1}}		    % Entry name (birth, address, etc.)
+		\hspace{1.5em} #2 \par}  % Entry value
+
+\newcommand{\SkillsEntry}[2]{   % Same as \PersonalEntry
+		\noindent\hangindent=2em\hangafter=0 % Indentation
+		\parbox{\spacebox}{    % Box to align text
+		\textit{#1}}			  % Entry name (birth, address, etc.)
+		\hspace{1.5em} #2 \par}  % Entry value	
+		
+\newcommand{\EducationEntry}[4]{
+		\noindent \textbf{#1} \hfill   % Study
+		\colorbox{Black}{%
+			\parbox{6em}{%
+			\hfill\color{White}#2}} \par % Duration
+		\noindent \textit{#3} \par    % School
+		\noindent\hangindent=2em\hangafter=0 \small #4 % Description
+		\normalsize \par \sepspace}
+
+\newcommand{\WorkEntry}[3]{				 % Same as \EducationEntry
+		\noindent \textbf{#1} \hfill   % Jobname
+		\colorbox{Black}{\color{White}#2} \par % Duration
+		%\noindent \textit{#3} \par       % Company
+		\noindent\hangindent=2em\hangafter=0 \small #3 % Description
+		\normalsize \par \sepspace}
+%%% Begin Document
+%%% ------------------------------------------------------------
+\begin{document}
+% you can upload a photo and include it here...
+%\begin{wrapfigure}{\textwidth}
+%	\vspace*{-2em}
+%		\includegraphics[width=0.25\textwidth]{Photo.jpg}}
+%\end{wrapfigure}
+
+\MyName{BRONSTEIN Samuel}
+\MySlogan{Curriculum Vitae}
+
+\sepspace
+
+%%% Personal details
+%%% ------------------------------------------------------------
+\NewPart{Profil}{}
+
+\PersonalEntry{Naissance}{17 Octobre 1998 à Nice, France.}
+\PersonalEntry{Addresse}{1b rue Roger Martin du Gard, 06000 Nice, France.}
+\PersonalEntry{Téléphone}{(+33) 6 22 56 71 17}
+\PersonalEntry{E-Mail}{\url{samuel.bronstein@mis.mpg.de}}
+\PersonalEntry{Site Web}{\url{https ://sites.google.com/view/samuelbronstein}}
+
+%%% Education
+%%% ------------------------------------------------------------
+\NewPart{Expérience professionnelle}
+\WorkEntry{Postdoctorat}{2024-}{Max Planck Institute, Leipzig}{
+	Je suis actuellement en postdoctorat de recherche à Leipzig, dans l'équipe d'Anna Wienhard.}
+\NewPart{Formation}{}
+\EducationEntry{Thèse en Mathématiques}{2021-2024}{Ecole Normale Superieure, Paris}{
+	J'ai effectué une thèse au département de mathématiques de l'ENS, sous la supervision de Nicolas Tholozan.
+	La thèse traite de surfaces minimales équivariantes en espaces hyperboliques.}
+%In 2022, I was a secretary of the national selection examination for the entry at ENS.
+%From 2022 to 2024, I taught exercise sessions at Master 1 level in Functional Analysis, at ENS.}
+
+\EducationEntry{Maitrise de mathématiques}{2019-2020}{Université Paris Sud, Orsay}{
+	Master de mathématiques en Arithmétique, Analyse et Géométrie (AAG) à Orsay.
+	J'ai réalisé un mémoire avec Nicolas Tholozan (ENS, Paris) sur les 4-variétés hyperboliques et les 3-variétés conformément plates.}
+
+\EducationEntry{Ecole Normale Superieure}{2017-2021}{Ecole Normale Superieure, Paris}{
+	4 ans de formation en mathématiques, avec mineure en biologie.
+	En 2019, j'ai effectué un stage de 5 mois sur les statistiques Bayésiennes, sous la direction de Stefan Engblom (ITC, Uppsala, Suède).}
+
+\EducationEntry{License de Mathématiques}{2017-2018}{Sorbonne-université, Paris}{
+	License de mathématiques (mention Très Bien) de Paris.
+	J'ai effectué un mémoire de License intitulé "Contributions au transport branché" sous la direction de Bertrand Maury (DMA, ENS) et Filippo Santambrogio (Univ. Lyon 1).}
+
+\EducationEntry{Classe Préparatoire}{2015-2017}{Lycée Masséna, Nice, France}{Prépa MPSI et MP* au Lycée Masséna, Nice.}
+
+\NewPart{Enseignement et responsabilités administratives}
+Les divers travaux décrits ici faisaient partie de mes charges dans mon contrat de Caïman avec l'Ecole Normale Supérieure.
+
+\WorkEntry{Groupe de Lecture sur la théorie des réseaux}{2023}{
+	A l'automne 2023, j'ai dirigé un groupe de lecture sur la théorie des réseaux, au niveau L3 à l'Ecole Normale Supérieure.}
+\WorkEntry{Travaux dirigés en Analyse Fonctionnelle}{2022-2024}{
+	J'ai enseigné pendant 3 ans les travaux dirigés d'Analyse fonctionnelle au niveau M1 à l'Ecole Normale Supérieure.}
+\WorkEntry{Secrétariat du concours d'entrée MP à l'Ecole Normale Supérieure}{2022}{
+	J'ai été secrétaire du concours national d'entrée aux ENS en section MP. Le directeur du concours étant François Charles pour cette année.}
+
+%%% Work experience, etc
+%%% ------------------------------------------------------------
+\NewPart{Publications et Prépublications}{}
+\begin{itemize}
+	\item %$(\ast)$
+		Anosov deformations of Barbot representations (preprint, 2025),
+		en collaboration avec Colin Davalo (Université de Torino)
+	\item
+	Dominating manifolds by radial spaces (preprint, 2025)
+	\item %$(\ast)$
+	Tykhyy's conjecture on finite mapping class group orbits (preprint, 2024),
+	en collaboration avec Arnaud Maret (Sorbonne Université)
+	\item	
+	Almost-fuchsian representations in $\rm{PU}(2,1)$ (preprint, 2025).
+	\item
+	The asymptotic Plateau problem for almost-fuchsian submanifolds (accepté pour publication in Annales de l'Institut Fourier, 2023)
+	\item %$(\ast)$
+	Almost-fuchsian structures on disk bundles over a surface (accepté pour publication dans Analysis and PDE, 2023)
+	\item
+	Maximal operators on hyperbolic triangles, en collaboration avec Romain Branchereau and
+	Anthony Gauvan, (publié dans Collecteana Matematica, 2023)
+	\item %$(\ast)$
+	On a convexity property of the space of almost fuchsian immersions, en collaboration avec
+	Graham Andrew Smith (Puci, Rio de Janeiro) (publié dans Geometriae Dedicata, 2023)
+	\item
+	Bayesian inference in epidemics : linear noise analysis[J]. Mathematical Biosciences and Engineering, 2023. En collaboration avec Stefan Engblom et Robin Marin.
+\end{itemize}
+%\NewPart{Commentaires sur les travaux les plus pertinents}
+%Les 3 travaux marqués d'une $(\ast)$ sont particulièrement pertinents.
+%\begin{itemize}
+%	\item
+%		\emph{On a convexity property of the space of almost fuchsian immersions}, en collaboration avec Graham Andrew Smith (Puci, Rio de Janeiro).
+%		Les immersions presques-Fuchsiennes sont des immersions du disque vers l'espace hyperbolique, de petite seconde forme fondamentale.
+%		Elles sont essentielles à la notion de représentation presque-Fuchsienne, représentations de groupes de surface dans $\mathrm{SL}(2,\mathbb C)$
+%		avec des propriétés géométriques particulières : elles admettent par exemple un unique disque minimal équivariant.
+%
+%		Dans ce travail, nous étudions l'espace des différentielles de Hopf des immersions minimales presques-Fuchsiennes de surfaces de Riemann compactes.
+%		Nous montrons que la courbure extrinsèque de l'immersion à un point arbitrairement fixé est une fonction concave en la différentielle de Hopf.
+%		En conséquence, nous montrons que l'espace de ces différentielles de Hopf est un sous-ensemble convexe de l'espace des différentielles
+%		quadratiques holomorphes sur la surface. Nous traitons aussi le cas non-équivariant, et nous obtenons des bornes supérieures et inférieures
+%		pour la taille de cet ensemble.
+%	\item
+%		\emph{Almost-fuchsian structures on disk bundles over a surface} (preprint, 2023).
+%		Concernant l'espace hyperbolique de dimension 4, ce travail s'intéresse à construire des exemples de variétés uniformisées par $\mathbb H^4$
+%		qui sont homotopiquement équivalentes à une surface sans être homéomorphe au produit de ladite surface par un disque.
+%		
+%		Fixant un entier $d>0$, nous montrons l'existence de représentations convexe-cocompactes de groupes de surface dans $\mathrm{SO}(4,1)$ qui admettent
+%		une application minimalement plongée dont la norme de la seconde forme fondamentale est plus petite que $1$,
+%		et dont la variété hyperbolique de dimension 4 correspondante est l'espace total d'un fibré en disques de degré $d$ sur la surface,
+%		si le genre de la surface considérée est assez grand. Nous montrons aussi que nous pouvons réaliser ces représentations
+%		comme des variations complexes de structure de Hodge. Cela fournit des exemples de quasi-cercles dans la $3$-sphère qui sont le
+%		bord de disques superminimaux dans $\mathbb H^4$ de seconde forme fondamentale arbitrairement petite.
+%		Ce sont des exemples de représentations presque-fuchsiennes généralisées qui ne peuvent pas être obtenues comme
+%		déformations de représentations fuchsiennes par représentations fidèle et discrète.
+%	\item
+%		\emph{Tykhyy's conjecture on finite mapping class group orbits} (preprint, 2024), en collaboration avec Arnaud Maret (Sorbonne Université, Paris)
+%
+%		Les représentations dites de Deroin--Tholozan sont des composantes connexes compactes de la variété de caractère relative d'une sphère épointée
+%		dans $\mathrm{PSL}(2,\mathbb R)$. Ainsi, elles ont diverses propriétés importantes, par exemple ce sont des variations universelles de structure de Hodge.
+%		D'un point de vue plus géométrique, l'image de toute courbe simple est une transformation elliptique, donc fixant un point dans le plan hyperbolique.
+%		Cela permet de paramétrer ces représentations par ce qu'on appelle des chaines de triangles, et d'avoir une description précise de l'action du Mapping
+%		Class Group sur ces composantes.
+%
+%		Nous classifions les orbites finies de l'action du Mapping Class Group sur la variété de caractère des représentations
+%		de sphères épointées dites de Deroin--Tholozan. En particulier, nous prouvons que cette action n'a pas d'orbites finies
+%		dès que la sphère a été épointée d'au moins 7 points. Pour la sphère épointée 6 fois, nous montrons qu'il y a une unique famille à 1 paramètre
+%		d'orbites finies. Notre méthode retrouve la classification faite par Tykhyy pour la sphère privée de 5 points. La preuve se fait par récurrence
+%		et repose sur la classification de Lisovyy--Tykhyy des orbites finies du Mapping Class Group pour la sphère privée de 4 points.
+%		Nos résultats sur les représentations de Deroin--Tholozan constituent les derniers cas non couverts pour terminer
+%		la preuve de la conjecture de Tykhyy sur les orbites finies du Mapping Class Group pour les représenations de la sphère épointée dans $\mathrm{SL}(2,\mathbb C)$,
+%		après les travaux récents de Lam--Landesman--Litt.
+%\end{itemize}
+\NewPart{Conférences et Seminaires}{}
+\WorkEntry{Aussois, France}{Août 2025}
+{J'ai organisé le workshop : Universal Teichmüller Theory : Classical and Higher-Rank, avec Farid Diaf et Alex Nolte. }
+\WorkEntry{IHP, Paris, France}{Mai-Juin 2025}
+{J'ai présenté mes travaux au programme IHP 'HighRags', organié par Kenneth Bromberg, Beatrice Pozzetti, Andrès Sambarino et Nicolas Tholozan.
+J'ai aussi donné un mini-cours intégré dans le mini-cours donné par Brian Collier dans ce programme.}
+\WorkEntry{Aussois, France}{Août 2024}
+{Participation au workshop "Connected components of character varieties", organisé par Alex Nolte, Max Riestenberg et Suzanne Schlich.}
+\WorkEntry{Tianjin, China}{Juin 2024}
+{The International Workshop on Higher Teichmüller Theory, organisé par Daniele Alessandrini, Qiongling Li et Nicolas Tholozan.}
+\WorkEntry{Orsay, France}{November 2022}
+{"Paroles aux jeunes chercheuses et chercheurs en géométrie et dynamique" organisé par le GDR Platon}
+\WorkEntry{Autrans, France}{August 2022}
+{Le workshop "Minimal surfaces in symmetric spaces and Labourie's conjecture", organisé par Beatrice Pozzetti, Andrea Seppi et Jeremy Toulisse}
+\WorkEntry{Chicago, USA}{June 2022}
+{J'ai présenté un Poster à l'évènement "Geometric structures (re)United" organisé à l' UIC, Chicago par Brian Collier et Laura Schaposnik}
+\WorkEntry{Heidelberg, Germany}{January 2022}
+{Workshop "Positivity in Lie groups" organisé par Arnaud Maret et Xenia Flamm.}
+J'ai aussi été invité aux séminaires suivants :
+
+Université Paris Diderot (Octobre 2022), Luxembourg (Octobre 2022),
+Joint online seminar on Teichmuller theory and related topics (Juin 2023), Strasbourg (Juin 2023),
+Nice (Octobre 2023), Grenoble (Janvier 2024), Nancy (Février 2024), Cergy--Pontoise (Septembre 2024), Montpellier (Octobre 2024), Web-Seminaire Painlevé Equations (Juin 2025),
+IHÉS (Novembre 2025), Berlin (Décembre 2025)
+
+%%% Skills
+%%% ------------------------------------------------------------
+\NewPart{Compétences}{}
+
+\SkillsEntry{Langues}{Français (natif)}
+\SkillsEntry{}{Anglais (courant)}
+\SkillsEntry{}{Allemand (courant)}
+%\SkillsEntry{}{Swedish (notions)}
+\SkillsEntry{Programmation}{\textsc{Python}, \textsc{Matlab}, \LaTeX}
+
+
+
+
+%%% References
+%%% ------------------------------------------------------------
+%%%\NewPart{References}{}
+%%%Available upon request
+\end{document}

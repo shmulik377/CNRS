@@ -1,0 +1,210 @@
+\documentclass[12pt]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{esint}%for fint
+
+\usepackage[pdftitle={ResumeTravaux},
+  pdfauthor={Samuel Bronstein},
+  pdffitwindow=true,
+  breaklinks=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=red,
+  citecolor=red,
+  anchorcolor=red]{hyperref}
+\usepackage{titleps}
+\usepackage{xcolor}
+\definecolor{links}{RGB}{70,0,255}
+\hypersetup{citecolor=blue,linkcolor=links}
+
+\usepackage{subfiles}
+
+\usepackage[backend=biber,style=alphabetic]{biblatex}
+\addbibresource{references.bib}
+
+\numberwithin{equation}{section}
+\numberwithin{table}{section}
+\numberwithin{figure}{section}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\R}{\mathbb R}
+\renewcommand{\H}{\mathbb H}
+\renewcommand{\S}{\mathbb S}
+\newcommand{\Hom}{\text{Hom}}
+\newcommand{\Tr}{\text{Tr}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\calA}{\mathcal A}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\calV}{\mathcal V}
+\newcommand{\T}{\mathbb T}
+\newcommand{\calZ}{\mathcal Z}
+\newcommand{\dbar}{\overline{\partial}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Vol}{\text{Vol}}
+\newcommand{\avg}[1]{\overline{#1}}
+\newcommand{\II}{\text{I\!I}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Isom}{\mathrm{Isom}}
+\newcommand{\Teich}{\mathfrak{T}}
+\newcommand{\Map}{\mathrm{Map}}
+\newcommand{\mycomment}[1]{\textcolor{blue}{#1}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+%\newtheorem*{theorem*}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+%\newtheorem{proposition}[theorem]{Proposition}
+%\newtheorem{propdef}[theorem]{Propriété-Définition}
+%\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+%\newtheorem{algorithm}[theorem]{Algorithm}
+%\newtheorem{criterion}[theorem]{Criterion}
+
+\theoremstyle{definition}
+%\newtheorem{definition}[theorem]{Definition}
+%\newtheorem{assumption}[theorem]{Assumption}
+%\newtheorem{convention}[theorem]{Convention}
+%\newtheorem{example}[theorem]{Example}
+%\newtheorem{notation}[theorem]{Notation}
+%\newtheorem{condition}[theorem]{Condition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{objectif}[theorem]{Objectif}
+%\newtheorem{problem}[definition]{Problem}
+
+%\theoremstyle{remark}
+%\newtheorem{remark}{Remark}[section]
+
+\title{Résumé des productions effectuées}
+\author{Samuel Bronstein}
+\date{2025}
+
+\begin{document}
+\maketitle
+%\begin{thebibliography}
+%\bibitem{BS24}
+\begin{enumerate}
+\item\underline{On a convexity property of the space of almost fuchsian immersions}
+
+\textbf{Reference:}
+\fullcite{BS24}
+
+Dans ce papier, nous étudions l'espace  des modules des immersions presque-fuchsiennes du disque unité vers l'espace hyperbolique de dimension $3$ $\H^3$, c'est à dire celui des immersions harmoniques conformes complètes de $\H$ vers $\H^3$
+dont la seconde forme fondamentale est bornée par $1$. Nous montrons que cet espace de module est naturellement paramétré par un convexe de l'espace des différentielles quadratiques holomorphes bornées sur le plan hyperbolique,
+duquel nous fournissons quelques estimées quantitatives. La preuve de ce résultat repose sur une propriété de convexité de la fonctionnelle d'Énergie le long de rayons de différentielles de Hopf d'immersions presque-fuchsiennes.
+
+Cela redémontre dans un cadre universel un résultat dû à Uhlenbeck à propos de la topologie de l'espace des disques presque-fuchsiens. En particulier via cette paramétrisation il est stable par multiplication par un scalaire de norme plus petite ou
+égale à 1, et dont les points fixes sont les immersions géodésiques.
+
+En appliquant ces résultats aux immersions équivariantes par un groupe de surface, nous obtenons un plongement de l'espace des modules des représentations presque-fuchsiennes vers l'espace cotangent à l'espace de Teichmüller, dont l'image est
+fibre à fibre un convexe équilibré autour de zéro. Cela fournit donc une métrique Finslérienne sur l'espace de Teichmüller, dont la complétion reste à étudier.
+
+\item\underline{On almost-fuchsian submanifolds of Hadamard spaces and the asymptotic Plateau problem}
+
+\textbf{Reference:}
+\fullcite{Bro23Hadamard}
+
+Dans ce papier, j'étends la notion d'immersion presque-fuchsienne à des immersions $f:Y\rightarrow X$, où $Y$ est une variété et $X$ un variété riemannienne complète simplement connexe de courbure sectionnelle majorée par $-1$.
+Une immersion complète $f$ est alors dite presque-fuchsienne si elle est minimale et de seconde forme fondamentale bornée par $-1$.
+Nous montrons dans ce cadre que ces immersions sont des plongements propres, et que l'application exponentielle fournit un difféomorphisme entre le fibré normal à $f$ et $X$, qui s'étend au bord asymptotique de $X$, ainsi dans cette compactification
+l'image de $f$ est une boule fermée dont le bord est une sphère dans le bord de $X$.
+
+Pour ces sphères la nous montrons ensuite que le problème de Plateau admets une unique solution donnée par le bord de $X$, généralisant donc les résultats d'Uhlenbeck dans ce cadre là. Ces résultats ouvrent la voie vers une étude systématique des variétés presque fuchsiennes et des représentations presque-fuchsiennes dans un groupe de Lie de rang $1$.
+
+\item\underline{Almost-fuchsian structures on disc bundles over a surface}
+
+\textbf{Reference:}
+\fullcite{Bro23H4}
+
+Dans ce papier, nous considérons la généralisation de représentation presque-fuchsienne à $\rm{SO}(4,1)$, et nous posons la question suivante: Quelles variétés $4$-dimensionnelles peuvent être munies d'une métrique d'holonomie presque-fuchsienne ?
+Une telle variété étant nécessairement difféomorphe à l'espace total d'un fibré vectoriel de rang $2$ sur une surface, ces fibrés sont topologiquement caractérisés par leur
+degré $e$ ainsi que par le genre de la surface sur laquelle elles fibrent $g$.
+Nous montrons l'existence d'une constante $\eps>0$ telle que tout fibré vérifiant $e<\eps\cdot(g-1)$ admets une métrique d'holonomie presque-Fuchsienne.
+
+En particulier, cela démontre que pour $g$ suffisament grand, l'espace des modules des représentations presque-Fuchsiennes admets plusieurs composantes connexes. Il existe
+donc des représentations presque-Fuchsiennes ne pouvant pas être obtenues par déformations de représentations fuchsiennes par un chemin de représentations fidèles et discrètes.
+
+Ces exemples construits sont toutefois des petites déformations de variations de structures de Hodge presque-fuchsiennes, c'est à dire qu'ils vérifient le fait suivant, pour l'action naturelle de $\C^\ast$ sur l'espace des surfaces minimales équivariantes dans $\H^4$: pour $|z|<1$ et $f$ un tel exemple , alors $z\cdot f$ est encore une immersion équivariante
+presque-fuchsienne. Ces exemples se rétractent donc sur des points fixes de cette action, qui correspondent à des immersions superminimales.
+
+\item\underline{Maximal operators on hyperbolic triangles}
+
+\textbf{Reference:}
+\fullcite{BBG23}
+
+Ce papier est une collaboration avec Anthony Gauvan (Nanterre) et Romain Branchereau (McGill).
+Nous considérons des opérateurs maximaux sur le plan hyperbolique à la Hardy--Littlewood: Étant donné une famille d'ensembles mesurables $\mathcal M$
+du plan hyperbolique, on associe un opérateur maximal $T$, défini sur l'ensemble des fonctions bornées, de la facon suivante:
+pour $x$ dans le plan hyperbolique et $f:\H\rightarrow\R$, $T(f)(x)$ est le supremum des moyennes de $f$ sur les ensembles de $M$ contenant $x$.
+Nous considérons en particulier des ensembles $M$ constituées de triangles géodésique et invariant par isométrie.
+Pour chacun de ces ensembles, nous caractérisons pour quels $p$ l'opérateur $T$ s'étend en un endomorphisme borné de $L^p_{loc}(\H)$.
+
+\item\underline{Almost-fuchsian representations in $\rm{PU}(2,1)$}
+
+\textbf{Reference:}
+\fullcite{BroHolo}
+
+Dans ce papier, nous prenons la même approche pour $\rm{SO}(4,1)$, mais pour des immersions dans le plan hyperbolique complexe $\H^2_\C$.
+Nous construisons des exemples d'immersion holomorphe équivariante du plan hyperbolique vers $\H^2_\C$ dont la seconde forme fondamentale est arbitrairement petite,
+mais tel que l'invariant de Toledo des représentations associées est non-maximale. Ainsi, nous sommes capables de construire des représentations 
+presque-fuchsiennes, donc en particulier convexes-cocompactes, qui sont non-maximales. En particulier, elles ne sont donc pas déformables sur des représentations
+fuchsiennes. Ce sont les premiers exemples d'immersion holomorphe équivariante non géodésique qui soient des plongements.
+La méthode de construction de ces exemples est présentée comme un contrôle général sur certaines solutions de système couplés de $2$ EDPs, combinant une équation de
+Poisson sur une surface hyperbolique avec une EDP quasi-linéaire elliptique de type Gauss--Codazzi.
+
+\item\underline{Dominating manifolds by radial spaces}
+
+\textbf{Reference:}
+\fullcite{BroDom}
+
+Ce papier revient sur une inégalité fonctionnelle bien connue en analyse géométrique: l'inégalité de Moser--Trudinger.
+Nous introduisons une méthode générale, reposant sur un réarrangement symétrique, pour démontrer des inégalités fonctionnelles sur des variétés "tempérées",
+Cette méthode se présente le mieux pour des espaces métriques mesurés, en particulier pour des $\rm{CD}(k,n)$-espaces, généralisations
+des variétés riemanniennes avec courbure de Ricci minorée par $k$ et dimension plus petite ou égale à $n$.
+
+En restreignant aux variétés riemanniennes compactes à courbure minorée, cela permet de controler les constantes apparaissant dans les inégalités de Sobolev ou de Moser-Trudinger
+par des invariants géométriques classiques tel que le trou spectral et le rayon d'injectivité.
+
+Une application de ce processus est la construction de familles de surfaces hyperbolique "équilibrées", dont le genre est arbitrairement grand mais dont les constantes de Sobolev restent bornées. Cela ouvre la voie à une étude systématique des équations de courbure sur une telle famille, et à la construction d'exemples d'immersions exotiques en genre suffisament grand.
+
+\item\underline{Anosov deformations of Barbot representations}
+
+\textbf{Reference:}
+\fullcite{BD25}
+
+Ce papier est l'objet d'une collaboration avec Colin Davalo (Université de Torino).
+On considère une famille bien choisie de fibrés de Higgs polystable de rang $3$, et en controlant les solutions des équations de Hitchin pour ces fibrés, nous obtenons des familles
+de représentations de groupe de surface dans $\rm{SL}(3,\R)$ qui sont Anosoviennes, donc en particulier fidèle et discrète.
+C'est les premiers exemples de fibrés de Higgs dont un controle explicite sur l'équation de Hitchin permet de démontrer que les immersions harmoniques/minimales correspondantes
+sont des plongements.
+Ce papier se concentre sur le cas $\SL(3,\R)$, mais mène naturellement à une conjecture de Collier à propos des tranches de Slodowy des lieux fuchsiens des variétés des caractères: conjecture étant qu'elles sont composées de représentations fidèles
+et discrètes. Il s'avère que dans le cas $\SL(3,\R)$, nous montrons que les fibrés cycliques des tranches de Slodowy correspondent via la correspondance de Hodge non abéliennes a des représentations anosoviennes. Nous étudions aussi leurs domaines
+de discontinuité, qui sont des ouverts de la variété des drapeaux complets de $\R^3$ sur le quel la représentation agit proprement discontinument et cocompactement. Dans ce cas la, nous montrons que le quotient de ce domaine de discontinuité
+est un fibré en cercles sur la surface en question, et admettant la propriété suivante: chaque fibre de la fibration se développe sur une conique de drapeaux, c'est a dire l'ensemble des points et droites tangentes a une conique du plan projectif.
+
+\item\underline{Tykhyy's conjecture on finite mapping class group orbits}
+
+\textbf{Reference:}
+\fullcite{BM25}
+
+Ce papier est l'objet d'une collaboration avec Arnaud Maret (Université de Strasbourg).
+Nous considérons les composantes connexes des variétés des caractères de la sphère trouée dites de Deroin--Tholozan. Ce sont des composantes compactes de la variété des
+caractères relative de la sphère trouée dans $\rm{PSL}(2,\R)$. Parmi celles-ci, on étudie et on classifie les orbites finies de l'action du Mapping Class Group.
+On observe en particulier que pour une sphère trouée au moins $7$ fois, il n'y a pas d'orbite finie irréductible du mapping class group qui
+n'envoie aucune courbe de bord sur un élément central. Nous établissons aussi la liste complète des orbites finies pour les sphères à 5 ou 6 trous envoyant toutes les
+courbes de bord sur des elliptiques de $\rm{PSL}(2,\R)$. Ce résultat repose sur la liste des orbites finies établies pour la sphère épointée 4 fois par Lysovyy et Tykhyy, ainsi que par un système de coordonnées pour les composantes
+Deroin--Tholozan introduites par Maret.
+Cela apporte une réponse positive, combinant avec des travaux récents de Lam, Landesman et Litt, à la conjecture de Tykhyy, et donne une classification des orbites
+finites du mapping class group pour les représentations de groupes de surfaces dans $\rm{SL}(2,\C)$.
+En corollaire, cela fournit une classification des solutions algébriques des systèmes dits de Schlesinger, généralisant la classification des solutions algébriques de Painlevé VI pour les sphères épointées plus de 4 fois.
+
+\end{enumerate}
+\end{document}

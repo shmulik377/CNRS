@@ -1,0 +1,340 @@
+\documentclass[12pt]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{esint}%for fint
+
+\usepackage[pdftitle={DisquesPFH4},
+  pdfauthor={Samuel Bronstein},
+  pdffitwindow=true,
+  breaklinks=true,
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=red,
+  citecolor=red,
+  anchorcolor=red]{hyperref}
+\usepackage{titleps}
+\usepackage{xcolor}
+\definecolor{links}{RGB}{70,0,255}
+\hypersetup{citecolor=blue,linkcolor=links}
+
+\usepackage{subfiles}
+
+\numberwithin{equation}{section}
+\numberwithin{table}{section}
+\numberwithin{figure}{section}
+
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\R}{\mathbb R}
+\renewcommand{\H}{\mathbb H}
+\renewcommand{\S}{\mathbb S}
+\newcommand{\Hom}{\text{Hom}}
+\newcommand{\Tr}{\text{Tr}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\calA}{\mathcal A}
+\newcommand{\calE}{\mathcal E}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\calV}{\mathcal V}
+\newcommand{\T}{\mathbb T}
+\newcommand{\calZ}{\mathcal Z}
+\newcommand{\dbar}{\overline{\partial}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Vol}{\text{Vol}}
+\newcommand{\avg}[1]{\overline{#1}}
+\newcommand{\II}{\text{I\!I}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\PU}{\mathrm{PU}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Isom}{\mathrm{Isom}}
+\newcommand{\Teich}{\mathfrak{T}}
+\newcommand{\Map}{\mathrm{Map}}
+\newcommand{\mycomment}[1]{\textcolor{blue}{#1}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+%\newtheorem*{theorem*}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+%\newtheorem{proposition}[theorem]{Proposition}
+%\newtheorem{propdef}[theorem]{Propriété-Définition}
+%\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+%\newtheorem{algorithm}[theorem]{Algorithm}
+%\newtheorem{criterion}[theorem]{Criterion}
+
+\theoremstyle{definition}
+%\newtheorem{definition}[theorem]{Definition}
+%\newtheorem{assumption}[theorem]{Assumption}
+%\newtheorem{convention}[theorem]{Convention}
+%\newtheorem{example}[theorem]{Example}
+%\newtheorem{notation}[theorem]{Notation}
+%\newtheorem{condition}[theorem]{Condition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{objectif}[theorem]{Objectif}
+%\newtheorem{problem}[definition]{Problem}
+
+%\theoremstyle{remark}
+%\newtheorem{remark}{Remark}[section]
+
+\title{Projet de Recherche: Applications harmoniques dans les espaces homogènes}
+\author{Samuel Bronstein}
+\date{2025}
+
+\begin{document}
+\maketitle
+Mes domaines de recherche sont à la rencontre entre analyse géométrique, géometrie différentielles et géométrie complexe.
+Je m'intéresse particulièrement à l'étude des surfaces minimales dans les espaces homogènes, ainsi qu'à leurs groupes de symétries.
+
+\section{Sous variétés presque-fuchsiennes d'espaces négativement courbés}
+Cette partie s'intéresse particulièrement aux sous-variétés minimales d'un espace de courbure strictement négative invariantes par un groupe $\Gamma$.
+Au coeur de l'étude des systèmes intégrables asociés aux surfaces minimales en espaces homogènes, cela s'inscrit en particulier dans les thèmes de recherches de l'institut Elie Cartan de Lorraine, en particulier les intérêts de Samuel Tapie et Benoit Daniel.
+
+Introduites par Uhlenbeck en 1983~\cite{Uhl83}, les \emph{représentations presque-fuchsiennes} sont des représentations de groupes de surface à valeurs dans $\SL(2,\C)$
+admettant de fortes propriétés géométriques: elles admettent une surface minimale équivariante dans l'espace hyperbolique $\H^3$ de seconde forme fondamentale bornée par $1$.
+
+En particulier, ces représentations sont fidèles et discrètes, convexes-cocompactes, donc agissent cocompactement sur un convexe de $\H^3$, admettent une unique surface
+minimale équivariante. La dénomination représentation presque-fuchsienne s'est depuis généralisée aux notions de variétés presque-fuchsiennes, et immersions presque-fuchsiennes.
+
+La notion d'immersion et de représentation presque fuchsienne a depuis été étendue pour des
+représentations dans les isométries d'un espace de courbure sectionnelle majorée par -1, \cite{Bro23Hadamard}. Une question apparaît:
+\begin{question}
+	Quelles variétés $M$ admettent une métrique d'holonomie presque-fuchsienne ?
+\end{question}
+
+En dimension $3$, il découle des travaux d'Uhlenbeck que les $3$-variétés hyperboliques d'holonomie presque-fuchsiennes sont topologiquement~$S\times\R$
+pour $S$ une surface hyperbolique. Tout fibré vectoriel de fibre au moins $3$-dimensionnelle sur une surface de genre $g\geq 2$ admets une métrique
+hyperbolique d'holonomie presque-fuchsienne. En dimension $4$, nous savons seulement qu'une telle variété doit être un fibré en disques sur une surface hyperbolique.
+
+L'objectif principal de ce projet est de proposer une classifications des représentations presque-fuchsiennes dans $\SO(4,1)$
+via un objet plus fort: celui des variations de structure de Hodge presque-fuchsiennes.
+
+Un premier aspect serait de démontrer une propriété de stabilitité des surfaces minimales sous le flot de l'action de $\C^\ast$ : l'unicité de la surface minimale équivariante
+pour les représentations presque-fuchsiennes fournit naturellement un plongement de l'espace des représentations presque-fuchsiennes dans celui des surfaces minimales
+équivariantes dans l'espace symétrique, ce dernier étant muni d'une action de $\C^\ast$ préservant la structure conforme induite par l'application minimale.
+
+En s'inspirant de résultats établis pour les représentations presque-fuchsiennes dans $\SL(2,\C)$, je propose d'étudier la question suivante:
+
+\begin{question}
+	Étant donné une surface minimale presque-fuchsienne $f$ équivariante dans un espace symétrique de courbure négative, montrer que les surfaces
+	minimales $z\cdot f$ pour $|z|\leq 1$ sont aussi presque-fuchsiennes.
+\end{question}
+
+Ce résultat a été établi dans $\SL(2,\C)$, par des travaux de Trautwein~\cite{Tra19}, ainsi que Bronstein--Smith~\cite{BS24}.
+
+Une réponse positive à cette question mènerait naturellement à l'existence d'une rétraction de l'espace des surfaces minimales équivariantes presque-fuchsiennes
+vers celui des surfaces minimales presque-fuchsiennes qui sont des \emph{variations de structure de Hodge}, et apporterait une application de la géométrie différentielle
+à l'étude de celles-ci.
+
+\subsubsection{Surfaces presque-fuchsiennes dans $\PU(2,1)$}
+En dimension $4$, il existe à isométrie et scaling près $2$ espaces symmétriques complets de courbure strictement négative: l'espace hyperbolique réel $\H^4$ et
+le plan hyperbolique complexe $\H^2_\C$, dont le groupe des isométries holomorphes est $\rm{PU}(2,1)$. Ceci entraine naturellement la question:
+\begin{question}
+	Peut-on décrire l'espace des représentations presque-fuchsiennes d'un groupe de surface dans $\rm{PU}(2,1)$ ?
+\end{question}
+Notons qu'il existe $2$ plongements de $\rm{PSL}(2,\R)$ dans $\rm{PU}(2,1)$, l'un préservant un plan hyperbolique réel Lagrangien $\H^2_\R$
+et l'autre préservant un plan hyperbolique holomorphe $\H^1_\C$, correspondant aux inclusions $\rm{PO}(2,1)\hookrightarrow\rm{PU}(2,1)$ et $\rm{PU}(1,1)\hookrightarrow\rm{PU}(2,1)$.
+
+Loftin--McIntosh~\cite{LM13} ont décrit l'espace des représentations presque-fuchsiennes admettant une immersion presque-fuchsienne  \emph{Lagrangienne}, ce qui forme un lieu ouvert de l'espace
+des surfaces minimales équivariantes presque-fuchsiennes. Toutes les représentations correspondantes ont un invariant de Toledo nul.
+\begin{question}
+	Soit $\rho$ une représentation presque-fuchsienne d'invariant de Toledo zéro. Est-ce-que $\rho$ admets une immersion presque-fuchsienne équivariante Lagrangienne ?
+\end{question}
+Pour les représentations d'invariant de Toledo non trivial, j'ai construit~\cite{BroHolo} des exemples de représentations non-maximales admettant des immersions
+holomorphes presque-fuchsiennes dans $\H^2_\C$. Être holomorphe n'étant pas une condition ouverte, en déformant ces exemples nous obtenons des exemples
+de représentations presque-fuchsiennes n'obtenant pas d'immersion presque-fuchsienne holomorphe. Ces exemples sont construits pour des invariants de Toledo proches d'être maximal,
+c'est à dire proche de $g-1$, où $g$ est le genre de la surface.
+\begin{question}
+	Pour quelles valeurs possibles de l'invariant de Toledo existe-t-il des représentations presque-fuchsiennes ?
+\end{question}
+Il est possible de démontrer que pour un invariant de Toledo entre $1$ et $\frac{g-1}{3}$, une représentation presque-fuchsienne éventuelle ne peut pas admettre d'immersion
+équivariante presque-fuchsienne holomorphe ou Lagrangienne. Un résultat, positif ou négatif, pour ces représentations, apporterait donc une nouvelle saveur à l'étude
+des représentations presque-fuchsiennes.
+
+\section{Principe du local au global pour applications harmoniques en rang supérieur}
+Cette partie est actuellement le cadre d'une collaboration en cours avec Colin Davalo (Université de Torino) et Qiongling Li (Institut de Chern, Tianjin).
+Ses conséquences s'étendent dans diverses directions, en particulier la géométrie de l'espace des modules des fibrés de Higgs, des surfaces minimales. Dans ce cadre, il correspond
+bien aux thèmes de recherche du laboratoire AGM de Cergy-Pontoise ainsi que de l'institut Elie Cartan de Lorraine.
+
+Lorsque l'on considère des groupes de Lie de rang supérieur, l'espace symétrique n'est plus strictement négativement courbé, mais il admets des copies isométriques
+d'espaces euclidiens $\R^n$ pour $n\geq 2$ le rang du groupe.
+Dans ces cas là, une simple borne sur la norme de la seconde forme fondamentale n'est plus suffisante pour garantir que la surface minimale est plongée,
+ou même simplement proprement immergée !
+
+On s'intéresse donc ici à l'existence de conditions locales plus fortes qui forceraient une application équivariante dans l'espace symétrique à être proprement
+immergée. Dans cette direction, des travaux récents de Davalo~\cite{Dav23} donnent une première réponse, en terme de convexité de fonctions de Busemann en leurs points critique.
+
+Ces travaux ont donnés lieu à l'établissement de nouvelles familles de représentations de groupes de surfaces, par Bronstein--Davalo~\cite{BD25}, ainsi que Davalo--Evans~\cite{DE25},
+qui sont \emph{Anosoviennes}, donc en particulier stablement fidèle et discrète. Ces représentations n'admettent pour l'instauration pas d'autre description
+que par leurs surfaces minimales équivariantes.
+
+L'étude des représentations Anosoviennes a déjà plusieurs résultats spectaculaires à son actif, en particulier elle a permis la construction de ce qu'on appelle maintenant
+des composantes de Teichmüller supérieures, c'est à dire des composantes connexes de la variété de caractère d'un groupe de surface entièrement constituées de representations
+fidèles et discrètes.
+
+Ici, les nouveaux outils construits dans Davalo et Bronstein--Davalo permettent de construire des familles de représentations Anosoviennes qui ne vivent pas dans ces espaces
+de Teichmüller supérieurs.
+
+\subsubsection{Distributions parallèles de plans}
+Un premier aspect de ces nouveaux exemples est que ces surfaces minimales admettent des distributions parallèles de plans dans l'espace symétrique:
+En plus de l'application minimale $f$, il existe une connection $\nabla$ et une famille de plans tangents à l'espace symétrique parallèles pour la connexion $\nabla$.
+L'existence de ces distributions parallèles pour une connexion $\nabla$ de courbure négative étant cruciale dans Bronstein--Davalo, la question suivante apparaît:
+\begin{question}
+	Décrire l'espace des applications harmoniques équivariantes admettant une distribution parallèle de plans. Peut-on caractériser sa projection sur la variété
+	des caractères ?
+\end{question}
+L'existence de distributions parallèles de plans est fortement reliée à l'existence d'applications harmonique équivariantes dans des espaces homogènes de type $G/H$,
+ou $H$ est un sous-groupe compact de $G$. A priori cette question est bien plus ardue que pour un espace symétrique de type non-compact, comme la courbure de $G/H$ n'est
+plus en général négative ou nulle.
+\begin{question}
+	Soit $H$ un sous-groupe compact de $G$, et $K$ un sous-groupe compact maximal de $G$.
+	Etant donné une représentation de $\pi_1 S$ vers $G$, et son application harmonique equivariante $f:\widetilde S\rightarrow G/K$, existe-t-il une
+	section harmonique equivariante $s:\widetilde S\rightarrow G/H$ ?
+\end{question}
+
+\subsubsection{Tranches de Slodowy}
+Parmi ces représentations, certaines s'avèrent faire parties des \emph{tranches de Slodowy}. D'abord étudiées par Collier--Sanders~\cite{CS21}, ces tranches sont
+des familles de représentations construites à partir d'un plongement de $\SL(2,\R)$ dans un groupe de Lie semisimple $G$. Lorsque ce plongement de $\SL(2,\R)$ est magique,
+ces tranches de Slodowy fournissent des paramétrisations des composantes de Teichmüller supérieures, appelées correspondances de Cayley.
+Dans des travaux récents avec Colin, nous remarquons que certaines des tranches ont des propriétés de paralléllisabilité, c'est `a dire, qu'elles admettent naturellement des
+distributions parallèles, ce qui nous permet d'avancer la conjecture suivante:
+\begin{conjecture}
+	Soit $\SL(2,R)\rightarrow G$ un plongement dont toute la tranche de Slodowy est parallélisable. Alors toutes les représentations correspondantes sont Anosoviennes.
+\end{conjecture}
+En collaboration avec Davalo et Li, nous sommes en mesure de répondre positivement à cette conjecture dès que le plongement de $\SL(2,\R)$ est celui correspondant à une
+racine longue du diagramme de Dynkin d'un groupe complexe simple.
+
+\subsubsection{Fibrés de Higgs cycliques}
+Une autre caractéristique importantes des représentations que l'on considère et qu'elles proviennent de fibrés de Higgs cycliques: ces fibrés de Higgs vérifient
+que $(\calE,z\cdot\Phi)$ et $(\calE,\Phi)$ sont jauges-équivalents pour $z$ une racine de l'unité non triviale.
+Cette structure particulière permets de réduire l'équation de Hitchin à un système plus tractible, voire même dans certains cas à des systèmes de Toda affine.
+En particulier, les fibrés de Higgs cycliques fournissent facilement des exemples de représentations admettant des distributions parallèles.
+\begin{question}
+	Soit $(\calE,t\Phi)_{t\in\R}$ une famille à 1 paramètre de fibrés de Higgs cyclique qui converge en $0$ vers une représentation fidèle et discrète.
+	Est-ce-que tout ces fibrés de Higgs correspondent alors à des représentations fidèles et discrètes ?
+\end{question}
+Certains exemples particuliers de fibrés de Higgs cycliques, dits Coxeter-cycliques, ont été étudiés par Sagman--Tosic~\cite{ST25}. Dans ces cas-là, ils étudient la densité d'Énergie, i.e. le gradient de l'application harmonique équivariante,
+et montrent certaines propriétés de monotonicité. Il n'est pas clair si ces propriétés peuvent se généraliser à tout les fibrés de Higgs cycliques, ou même à ceux qui convergent
+vers une fuchsienne en zéro.
+\section{Composantes compactes des variétés de caractères}
+Ce projet a une saveur de géométrie complexe, ainsi que d'étude de fibrés paraboliques. Il correspond particulièrement aux laboratoires avec un fort intérêt pour l'étude
+des fonctionnelles d'Energies sur les espaces de modules, ainsi qu'a l'action de $\C^\ast$ sur les variétés des caractères, donc en particulier le laboratoire AGM de Cergy-Pontoise.
+
+L'étude des représentations de groupes de Surface ne se réduit pas à l'étude des représentations fidèles et discrètes. Ici nous nous intéressons aussi
+à l'études des composantes compactes des variétés de caractères via leurs applications harmoniques associées. Les exemples les plus classiques de composantes compactes
+de variétés des caractères correspondent à la variété de caractère dans un groupe de Lie compact. Mais ce ne sont pas les seules. Après Benedetto--Goldman~\cite{BG99}
+Deroin--Tholozan~\cite{DT19}, et Tholozan--Toulisse~\cite{TT21}, nous savons construire des exemples de composantes compactes de variétés de caractère dans des groupes de Lie Hermitiens, particulièrement
+$\rm{SU}(p,q)$. Ces composantes sont toujours construites pour les variétés de caractères d'une sphère épointée, et il semble peu probable que ce genre de construction puisse être
+construit sur une surface de genre non nul.
+
+\begin{question}
+	Pour quels groupes de Lie $G$, surfaces $S_{g,n}$, et classes de conjugaisons $\theta_1,\ldots,\theta_n$ dans $G$, existe-t-il une composante connexe compacte
+	de la variété des caractères relatives de $S_{g,n}$ dans $G$ ?
+\end{question}
+
+Dans un récent papier, Wu~\cite{Wu25} construit de facon systématique des composantes compactes de la variété des caractères d'une forme réelle d'un groupe
+de Lie complexe, à ceci près qu'on ne peut a priori prédire quelle est la forme réelle correspondante. Ainsi, cette méthode construit des nouveaux exemples dès que l'on s'assure
+par d'autres moyens que les $\theta_1,\ldots,\theta_n$ ne sont pas les monodromies périphérales d'une représentation unitaire.
+Ces composantes ont la particularité d'être des \emph{variations universelles de structures de Hodge}, c'est à dire que la fonctionnelle d'Energie est constante sur la composante
+en question.
+Je propose ici d'apporter une réciproque partielle à la construction de Wu:
+\begin{objectif}
+	Soit $S$ une sphère épointée au moins $4$ fois et soit $C$ une composante compacte de la variété des caractères relatives  de $S$ dans une forme réelle d'un groupe de Lie
+	$G$. Alors la fonctionnelle d'Energie est constante sur $G$.
+\end{objectif}
+Lorsque la fonctionnelle d'Energie est constante sur une composantes, chaque représentation est une variation de structure de Hodge, et on peut se demander quel est le niveau
+de la variation de structure de Hodge, c'est à dire le nombre de blocs impliqué dans la décomposition du fibré plat.
+Ici, on propose une description plus précise des composantes compactes:
+\begin{objectif}
+	Montrer que les composantes compactes des variétés des caractères des groupes de surface dans un groupe de Lie réel semi-simple sont les suivantes:
+	\begin{itemize}
+		\item
+			Celles à valeurs dans un groupe de Lie compact.
+		\item
+			Celles qui sont des variations universelles de structure de Hodge de niveau 2, lorsque la surface est une sphère épointée, et le groupe un groupe de Lie
+			Hermitien.
+		\item
+			Celles obtenues pour la sphère à 3 trous.
+	\end{itemize}
+\end{objectif}
+
+\subsubsection{Le cas particulier de la sphère à 3 trous}
+Pour la sphère à 3 trous, je suis capable de démontrer l'existence de composantes compactes sur lesquelles la fonctionnelle d'Energie est non triviale !
+En particulier, cela fournit des exemples de variétés compactes munies d'une action algébrique non-triviale de $\C^\ast$.
+\begin{question}
+	Quelles sont les composantes compactes des variétés des caractères relatives de la sphère épointée 3 fois ?
+\end{question}
+Il y a plus de variété parmi les composantes compactes de la sphère à 3 trous que pour les autres surfaces. C'est une conséquence des travaux de Falbel--Wentworth~\cite{FW09}
+que toutes les composantes relatives pour $G$ un groupe de Lie de rang $1$ sont compactes.
+
+Une fois que nous aurons construit des exemples de composantes sur lesquelles la fonctionnelle d'Energie est non triviale, il reste à classifier l'action de $\C^\ast$
+sur celle-ci.
+
+\subsubsection{L'étude des composantes compactes via la convolution intermédiaire de Katz}
+La convolution intermédiaire de Katz est un outil introduit par Katz afin de construire des difféomorphismes entre variétés de caractères relatives, à valeurs dans des groupes
+différents. Introduites afin d'étudier les systèmes rigides sur la sphère épointée, Lam--Landesman--Litt~\l'ont récemment utilisé, afin de démontrer que les composantes
+étudiées par Deroin--Tholozan sont Katz-équivalentes à des composantes connexes de variétés des caractères à valeurs dans un groupe compact.
+
+\begin{question}
+	Étant donné une composante compacte d'une variété de caractère relative sur laquelle la fonctionnelle d'Energie est triviale, montrer qu'elle est Katz-équivalente
+	à une composante d'une variété de caractère dans un groupe compact.
+\end{question}
+\subsubsection{Construction d'orbites finie de l'action du Mapping Class Group}
+En rang $2$, dans une récente collaboration avec Arnaud Maret, nous avons classifié les représentations dans les composantes compactes des variétés de caractères dans $\SL(2,\R)$
+qui sont des orbites finies de l'action du Mapping Class Group sur la variété de caractère.
+Cela a permis de compléter la classification de toutes les orbites finies du Mapping Class Group dans $\SL(2,\C)$, en résolvant une conjecture dûe à Tykhyy~\cite{Tyk22}.
+
+En rang supérieur ou égal à 3, il semble donc naturel de chercher à compter les orbites du Mapping Class Group dans ces composantes compactes.
+Une fa\c con naturelle de construire des orbites finies parmi ces composantes compactes est de chercher celles à valeurs dans $\SL_n(\mathcal O_K)$, dont les traces
+sont dans l'anneau des entiers d'un corps de nombre $K$. Il n'est pas vrai qu'une représentation dans une composante compacte et à valeurs dans $\SL_n(\mathcal O_K)$ est
+une orbite finie du mapping class group, mais cela est vrai si tous les conjugués de Galois appartiennent à des composantes compactes de la variété des caractères.
+
+\begin{question}
+	Parmi les représentations dans les composantes compactes des variétés de caractères, lesquelles ont traces à valeurs dans l'anneau des entiers d'un corps de nombre ?
+\end{question}
+
+\section{Groupes de réflections du plan hyperbolique complexe}
+Cette partie est consacrée à un projet indépendent, mené en collaboration avec Pierre-Louis Blayac et Arnaud Maret, de l'Université de Strasbourg.
+Etant donné un groupe de Lie $G$, le problème de Horn est le suivant: Quelles sont les triplets d'elliptiques dans $G$ tel qu'il existe $3$ éléments de $G$ qui soient
+dans ces trois classes de conjugaison fixées dont le produit vaut $1$ ?
+
+En d'autres termes, cela revient à demander pour quels triplets la variété de caractère relative correspondantes de la sphère à trois trous dans $G$ est non vide.
+
+Récemment, Marc-Zwecker~\cite{MZ24} a obtenu une résolution de ce problème dans $\rm{SU}(2,1)$ de fa\c con astucieuse. Elle a démontré que cet ensemble est défini par un polytope
+pour certaines coordonnées bien choisi, dont les faces correspondent contiennent des représentations obtenues à partir d'un triangle de plans hyperboliques holomorphiquement plongés dans $\H^2_C$.
+
+Ici, on s'intéresse au problème analogue de triangles Lagrangiens dans l'espace hyperbolique complexe:
+Etant donné $3$ plans Lagrangiens dans $\H^2_C$ s'intersectant $2$ à $2$ et $3$ involutions antiholomorphes $s_1,s_2,s_3$ fixant ces $3$ plans, le triplet $s_1s_2,s_2s_3,s_3s_1$
+est un triplet d'elliptiques dont le produit fait l'identité. Il n'est pas vrai en général qu tout triplet d'elliptiques dont le produit fait $1$ peut être décomposé de cette fa\c con.
+\begin{question}
+	Parmi les solutions au problème de Horn dans $\rm{SU}(2,1)$, lesquelles peuvent être réalisées par un triangle de Lagrangiens ?
+\end{question}
+
+L'espace des triplets de classes de conjugaison d'elliptiques dans $\SU(2,1)$ est $6$-dimensionnel, et chaque variété des caractères relative est de dimension $2$.
+Génériquement, l'espace des triangles de Lagrangiens dans une variété des caractères relatives est unidimensionnelle, ce qui laisse penser qu'il existe une fa\c con
+géométrique de déformer un triplet de Lagrangiens sans modifier les classes de conjugaison des elliptiques associés.
+
+\begin{question}
+	Peut-on décrire une action de $\S^1$ sur la variété des caractères relative qui préserve les triangles de Lagrangiens.
+\end{question}
+
+Noter qu'il existe une action naturelle du triple-tore $\T^3$ sur l'espace des triangles de Lagrangiens, qui corresponds au fait que pour chaque plan Lagrangien, il existe
+un cercle de réflections antiholomorphes le fixant. A priori cette action ne permet pas de préserver les classes de conjugaison relatives.
+
+\subsubsection{Chaines de triangles de Lagrangiens dans $\SU(2,1)$}
+Étant donné une décomposition en pantalons d'une sphère épointée, il est possible de construire une représentation de la sphère épointée en envoyant chaque pantalon
+sur un triplet de rotations engendrés par reflections antiholomorphes autour de $3$ plans Lagrangiens. Notre objectif est le suivant:
+\begin{objectif}
+	Montrer que les représentations engendrées par des chaines de triplets de Lagrangiens quelle que soit la décomposition en pantalons choisie forment
+	des composantes compactes des variétés de caractères relatives dans $\SU(2,1)$ ?
+\end{objectif}
+Une réponse positive à ce projet donnerait une description des composantes compactes dans $\SU(2,1)$ analogue à celle construite par Arnaud Maret dans sa thèse, et permettrait
+une étude systématique des orbites finies du Mapping Class Group dans ces composantes.
+\newpage
+\bibliographystyle{alpha}
+\bibliography{references}
+\end{document}

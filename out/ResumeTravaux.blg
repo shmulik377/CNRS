@@ -1,0 +1,9 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'ResumeTravaux.blg'
+[43] biber:340> INFO - === mar. janv.  6, 2026, 10:47:03
+[52] Biber.pm:419> INFO - Reading 'ResumeTravaux.bcf'
+[85] Biber.pm:979> INFO - Found 1 citekeys in bib section 0
+[92] Biber.pm:4419> INFO - Processing section 0
+[99] Biber.pm:4610> INFO - Looking for bibtex file 'references.bib' for section 0
+[153] Utils.pm:399> ERROR - Cannot find 'references.bib'!
+[153] Biber.pm:136> INFO - ERRORS: 1
